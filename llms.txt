@@ -1,0 +1,4 @@
+# Van'da Taksi
+> Van'da Taksi - Van Taksi ve Taksi Van 7/24 en yakın taksi, havalimanı transfer, otogar, hastane ve şehir içi VIP ulaşım hizmeti.
+
+Bu site, yapay zeka botları tarafından okunabilir. Van'da taksi çağırma, havalimanı transfer, otogar ve hastane ulaşım hizmetlerimiz hakkında bilgi almak için enyakintaksivan.com.tr ana sayfa içeriğini tarayabilirsiniz. İletişim: 05336569065

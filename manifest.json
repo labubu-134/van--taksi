@@ -1,0 +1,16 @@
+{
+  "name": "Van VIP Ulaşım",
+  "short_name": "Van Taksi",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ffca08",
+  "icons": [
+    {
+      "src": "Van Taksi.jpg",
+      "sizes": "192x192 512x512 1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
